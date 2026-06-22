@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stormy"
+  short_description: "Bilingual source-grounded STORM research reports"
+  default_prompt: "Use $stormy to research this topic with source-grounded perspectives:"
